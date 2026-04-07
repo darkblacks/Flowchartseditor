@@ -1,0 +1,5 @@
+{
+  "name": "FlowCharts Editor",
+  "description": "Um editor visual de páginas analíticas orientado por JSON, com drag and drop e edição de propriedades em tempo real.",
+  "requestFramePermissions": []
+}
